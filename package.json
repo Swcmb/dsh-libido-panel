@@ -38,8 +38,10 @@
     "plugin/locale/*.json",
     "docs/**",
     "panel/**",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
+  "license": "SEE LICENSE IN LICENSE",
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
